@@ -58,11 +58,29 @@
             </div>
         </div>
 
+                <div class="rekap-box" style="margin-bottom: 36px;">
+            <h2 style="margin-bottom: 14px;">Rekap Jimpitan Bulanan (Mei – 6 Desember 2026)</h2>
+            <div class="table-wrapper">
+                <table class="finance-table">
+                    <thead>
+                        <tr>
+                            <th>Bulan</th>
+                            <th>Total Jimpitan Terkumpul</th>
+                        </tr>
+                    </thead>
+                    <tbody id="rekapJimpitanBody"></tbody>
+                </table>
+            </div>
+        </div>
+
         <div class="filter-bar">
             <h2>Rincian Mutasi Kas</h2>
             <div class="filter-controls">
                 <select id="filterBulan" aria-label="Filter Bulan">
                     <option value="all">Semua Bulan</option>
+                </select>
+                <select id="filterKategori" aria-label="Filter Kategori">
+                    <option value="all">Semua Kategori</option>
                 </select>
                 <select id="filterTipe" aria-label="Filter Tipe">
                     <option value="all">Semua Jenis</option>
