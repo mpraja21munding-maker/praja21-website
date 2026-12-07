@@ -1711,9 +1711,13 @@ function renderRekapJimpitan() {
 }
 
 function renderKeuangan() {
-  const filterBulan = document.getElementById("filterBulan").value;
-  const filterTipe = document.getElementById("filterTipe").value;
-  const filterKategori = document.getElementById("filterKategori").value;
+  const elBulan = document.getElementById("filterBulan");
+  const elTipe = document.getElementById("filterTipe");
+  const elKat = document.getElementById("filterKategori");
+
+  const filterBulan = elBulan ? elBulan.value : "all";
+  const filterTipe = elTipe ? elTipe.value : "all";
+  const filterKategori = elKat ? elKat.value : "all";
   const tbody = document.getElementById("tabelTransaksiBody");
 
   const filtered = transaksiKeuangan.filter((item) => {
@@ -1731,9 +1735,14 @@ function renderKeuangan() {
     else totalKeluar += item.nominal;
   });
 
-  document.getElementById("totalMasuk").textContent = formatRupiah(totalMasuk);
-  document.getElementById("totalKeluar").textContent = formatRupiah(totalKeluar);
-  document.getElementById("saldoAkhir").textContent = formatRupiah(totalMasuk - totalKeluar);
+  const elMasuk = document.getElementById("totalMasuk");
+  const elKeluar = document.getElementById("totalKeluar");
+  const elSaldo = document.getElementById("saldoAkhir");
+  if (elMasuk) elMasuk.textContent = formatRupiah(totalMasuk);
+  if (elKeluar) elKeluar.textContent = formatRupiah(totalKeluar);
+  if (elSaldo) elSaldo.textContent = formatRupiah(totalMasuk - totalKeluar);
+
+  if (!tbody) return;
 
   if (filtered.length === 0) {
     tbody.innerHTML = '<tr><td colspan="5" style="text-align:center;">Belum ada data transaksi untuk filter ini.</td></tr>';
@@ -1759,29 +1768,43 @@ function renderKeuangan() {
 
 function populateFilters() {
   const selectBulan = document.getElementById("filterBulan");
-  const bulanSet = [...new Set(transaksiKeuangan.map((t) => t.bulan))].sort().reverse();
-  bulanSet.forEach((b) => {
-    const opt = document.createElement("option");
-    opt.value = b;
-    opt.textContent = namaBulan[b] || b;
-    selectBulan.appendChild(opt);
-  });
+  if (selectBulan) {
+    const bulanSet = [...new Set(transaksiKeuangan.map((t) => t.bulan))].sort().reverse();
+    bulanSet.forEach((b) => {
+      const opt = document.createElement("option");
+      opt.value = b;
+      opt.textContent = namaBulan[b] || b;
+      selectBulan.appendChild(opt);
+    });
+  }
 
   const selectKat = document.getElementById("filterKategori");
-  const katSet = [...new Set(transaksiKeuangan.map((t) => t.kategori))].sort();
-  katSet.forEach((k) => {
-    const opt = document.createElement("option");
-    opt.value = k;
-    opt.textContent = k;
-    selectKat.appendChild(opt);
-  });
+  if (selectKat) {
+    const katSet = [...new Set(transaksiKeuangan.map((t) => t.kategori))].sort();
+    katSet.forEach((k) => {
+      const opt = document.createElement("option");
+      opt.value = k;
+      opt.textContent = k;
+      selectKat.appendChild(opt);
+    });
+  }
 }
 
-document.addEventListener("DOMContentLoaded", () => {
+function initKeuangan() {
   populateFilters();
   renderRekapJimpitan();
   renderKeuangan();
-  document.getElementById("filterBulan").addEventListener("change", renderKeuangan);
-  document.getElementById("filterTipe").addEventListener("change", renderKeuangan);
-  document.getElementById("filterKategori").addEventListener("change", renderKeuangan);
-});
+
+  const elBulan = document.getElementById("filterBulan");
+  const elTipe = document.getElementById("filterTipe");
+  const elKat = document.getElementById("filterKategori");
+  if (elBulan) elBulan.addEventListener("change", renderKeuangan);
+  if (elTipe) elTipe.addEventListener("change", renderKeuangan);
+  if (elKat) elKat.addEventListener("change", renderKeuangan);
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initKeuangan);
+} else {
+  initKeuangan();
+}
