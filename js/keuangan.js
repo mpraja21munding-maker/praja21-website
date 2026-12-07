@@ -746,15 +746,15 @@ const transaksiKeuangan = [
   },
   {
     "tanggal": "2026-08-16",
-    "bulan": "2026-08",
+    "bulan": "2026-08-16",
     "keterangan": "Jimpitan Harian (Libur)",
     "kategori": "Jimpitan Harian",
     "tipe": "masuk",
     "nominal": 0
   },
   {
-    "tanggal": "2026-08-17",
-    "bulan": "2026-08",
+    "tanggal": "2026-12-16",
+    "bulan": "2026-12",
     "keterangan": "Apresiasi Warga",
     "kategori": "Dana Bantuan",
     "tipe": "masuk",
@@ -1137,7 +1137,7 @@ const transaksiKeuangan = [
     "nominal": 1278000
   },
   {
-    "tanggal": "2026-10-01",
+    "tanggal": "2026-10-24",
     "bulan": "2026-10",
     "keterangan": "Acara Ulang Tahun PRAJA 21 & Camping di Basecamp Perantunan (kekurangan Rp143.500 diambilkan dari kas)",
     "kategori": "Kegiatan & Acara",
@@ -1523,10 +1523,18 @@ const transaksiKeuangan = [
   {
     "tanggal": "2026-11-17",
     "bulan": "2026-11",
-    "keterangan": "Jimpitan Harian (Libur)",
+    "keterangan": "Jimpitan Harian (Tidak Diambil)",
     "kategori": "Jimpitan Harian",
     "tipe": "masuk",
     "nominal": 0
+  },
+  {
+    "tanggal": "2026-11-18",
+    "bulan": "2026-11",
+    "keterangan": "Denda kelalaian tidak mengambil",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 20000
   },
   {
     "tanggal": "2026-11-18",
