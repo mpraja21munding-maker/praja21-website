@@ -7,12 +7,12 @@
 // =========================================================================
 const transaksiKeuangan = [
   {
-    tanggal: "2026-12-01",
+    tanggal: "2026-12-06",
     bulan: "2026-12",
-    keterangan: "Saldo Awal Kas PRAJA 21",
-    kategori: "Saldo Awal",
+    keterangan: "Pendapatan Jimpitan Tanggal 06/12",
+    kategori: "Jimpitan Harian",
     tipe: "masuk",
-    nominal: 1250000
+    nominal: 31500
   },
   {
     tanggal: "2026-12-07",
