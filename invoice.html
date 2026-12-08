@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buat Nota &amp; Invoice | PRAJA 21</title>
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/section.css">
+<link rel="stylesheet" href="css/invoice.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <img src="assets/logo/logo-praja21.png" alt="Logo PRAJA 21">
+            <span>PRAJA 21</span>
+        </a>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="profile.html">Profil &amp; Sejarah</a></li>
+                <li><a href="organisasi.html">Struktur</a></li>
+                <li><a href="berita.html">Berita</a></li>
+                <li><a href="proker.html">Program Kerja</a></li>
+                <li><a href="keuangan.html" class="active">Keuangan</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+</header>
+
+<section class="page-header">
+    <div class="container">
+        <h1>Generator Nota &amp; Invoice</h1>
+        <p>Buat nota pembayaran, kuitansi, atau invoice resmi berlogo PRAJA 21 dan simpan sebagai PDF</p>
+    </div>
+</section>
+
+<section class="invoice-builder">
+    <div class="container">
+        <div class="builder-grid">
+            <div class="form-panel">
+                <h2>Isi Data Nota / Invoice</h2>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="inpJenis">Jenis Dokumen</label>
+                        <select id="inpJenis">
+                            <option value="NOTA PEMBAYARAN">Nota Pembayaran</option>
+                            <option value="INVOICE TAGIHAN">Invoice Tagihan</option>
+                            <option value="KUITANSI RESMI">Kuitansi Resmi</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="inpNomor">Nomor Dokumen</label>
+                        <input type="text" id="inpNomor" value="001/Nov/Br/PRAJA21/XII/2026">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="inpTanggal">Tanggal</label>
+                        <input type="date" id="inpTanggal">
+                    </div>
+                    <div class="form-group">
+                        <label for="inpStatus">Status Pembayaran</label>
+                        <select id="inpStatus">
+                            <option value="LUNAS">LUNAS</option>
+                            <option value="BELUM LUNAS">BELUM LUNAS</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="inpPihak">Kepada / Diterima Dari</label>
+                        <input type="text" id="inpPihak" placeholder="Contoh: Bapak Budi / Sponsorship Toko X">
+                    </div>
+                    <div class="form-group">
+                        <label for="inpMetode">Metode Pembayaran</label>
+                        <select id="inpMetode">
+                            <option value="Tunai">Tunai</option>
+                            <option value="Transfer Bank">Transfer Bank</option>
+                            <option value="QRIS">QRIS</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="items-editor">
+                    <label style="display:block;font-size:13px;font-weight:600;margin-bottom:8px;">Daftar Item / Keperluan</label>
+                    <div id="itemsContainer"></div>
+                    <button type="button" id="btnAddItem" class="btn-add-item">+ Tambah Baris Item</button>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="inpJabatan">Jabatan Penandatangan</label>
+                        <select id="inpJabatan">
+                            <option value="Bendahara 1 PRAJA 21">Bendahara 1 PRAJA 21</option>
+                            <option value="Bendahara 2 PRAJA 21">Bendahara 2 PRAJA 21</option>
+                            <option value="Ketua PRAJA 21">Ketua PRAJA 21</option>
+                            <option value="Sekretaris 1 PRAJA 21">Sekretaris 1 PRAJA 21</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="inpNamaTtd">Nama Penandatangan</label>
+                        <input type="text" id="inpNamaTtd" placeholder="Nama pengurus">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="inpCatatan">Catatan Tambahan</label>
+                    <textarea id="inpCatatan" rows="2">Terima kasih atas partisipasi dan dukungannya untuk PRAJA 21.</textarea>
+                </div>
+            </div>
+
+            <div class="preview-panel">
+                <div class="preview-header">
+                    <h2>Pratinjau Dokumen</h2>
+                    <button type="button" id="btnPrintInvoice" class="btn-print">
+                        <i class="fa-solid fa-print"></i> Cetak / Simpan PDF
+                    </button>
+                </div>
+
+                <div class="invoice-sheet">
+                    <div class="inv-top">
+                        <div class="inv-brand">
+                            <img src="assets/logo/logo-praja21.png" alt="Logo PRAJA 21">
+                            <div>
+                                <h3>PRAJA 21</h3>
+                                <p>Perkumpulan Remaja RT 02 RW 01<br>Dusun Krajan, Desa Munding, Kec. Bergas</p>
+                            </div>
+                        </div>
+                        <div class="inv-meta-title">
+                            <div class="doc-type" id="prevJenis">NOTA PEMBAYARAN</div>
+                            <p id="prevNomor">No: 001/Nov/Br/PRAJA21/XII/2026</p>
+                            <p id="prevTanggal">Tanggal: -</p>
+                        </div>
+                    </div>
+
+                    <div class="inv-info-row">
+                        <div>
+                            <strong>Kepada / Diterima Dari:</strong><br>
+                            <span id="prevPihak">Warga / Mitra PRAJA 21</span>
+                        </div>
+                        <div style="text-align:right;">
+                            <strong>Metode:</strong> <span id="prevMetode">Tunai</span><br>
+                            <span id="prevStatus" class="inv-status-badge status-lunas">LUNAS</span>
+                        </div>
+                    </div>
+
+                    <table class="inv-table">
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Uraian</th>
+                                <th class="num">Qty</th>
+                                <th class="num">Harga</th>
+                                <th class="num">Subtotal</th>
+                            </tr>
+                        </thead>
+                        <tbody id="prevItemsBody"></tbody>
+                    </table>
+
+                    <div class="inv-total-box">
+                        <div class="inv-total-inner">
+                            <span>Total</span>
+                            <span id="prevTotal">Rp0</span>
+                        </div>
+                    </div>
+
+                    <div class="inv-footer">
+                        <div class="inv-notes">
+                            <strong>Catatan:</strong><br>
+                            <span id="prevCatatan">-</span>
+                        </div>
+                        <div class="inv-sign">
+                            <div id="prevJabatan">Bendahara 1 PRAJA 21</div>
+                            <div class="sign-space"></div>
+                            <div>( <span id="prevPenandatangan">........................</span> )</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer id="footer">
+    <div class="container footer-container">
+        <div class="footer-about">
+            <img src="assets/logo/logo-praja21.png" alt="Logo PRAJA 21" loading="lazy">
+            <h3>PRAJA 21</h3>
+            <p>
+                Perkumpulan Remaja RT 02 RW 01 Dusun Krajan, Desa Munding yang menjadi wadah
+                generasi muda dalam membangun kebersamaan, kepedulian sosial,
+                serta semangat berkarya bagi masyarakat.
+            </p>
+        </div>
+        <div class="footer-menu">
+            <h4>Navigasi</h4>
+            <a href="index.html">Beranda</a>
+            <a href="profile.html">Profil</a>
+            <a href="organisasi.html">Struktur Organisasi</a>
+            <a href="berita.html">Berita</a>
+            <a href="proker.html">Program Kerja</a>
+            <a href="keuangan.html">Laporan Keuangan</a>
+            <a href="dokumen.html">Dokumen Resmi</a>
+            <a href="invoice.html">Buat Nota / Invoice</a>
+            <a href="contact.html">Kontak</a>
+        </div>
+        <div class="footer-contact">
+            <h4>Media Sosial</h4>
+            <p><i class="fa-brands fa-instagram"></i> @praja.21_</p>
+            <p><i class="fa-brands fa-tiktok"></i> @Praja21</p>
+            <p><i class="fa-solid fa-envelope"></i> mpraja21.munding@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        © 2026 PRAJA 21 | Perkumpulan Remaja RT 02 RW 01
+    </div>
+</footer>
+
+<a href="#" id="backToTop" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></a>
+<script src="js/navbar.js"></script>
+<script src="js/invoice.js"></script>
+</body>
+</html>

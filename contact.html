@@ -85,6 +85,45 @@
             </div>
         </div>
 
+                <div class="feedback-card" style="background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow-modern);border:1px solid var(--border-soft);border-top:4px solid var(--accent);padding:28px;margin-top:36px;">
+            <span class="section-tag">Aspirasi Warga</span>
+            <h2 style="margin-bottom:8px;">Kirim Kritik &amp; Saran</h2>
+            <p style="color:#555555;font-size:14px;margin-bottom:20px;">
+                Punya masukan, ide kegiatan, atau saran untuk RT 02 RW 01? Pesan akan dikirim langsung ke email resmi <strong>mpraja21.munding@gmail.com</strong>.
+            </p>
+            <form action="https://formsubmit.co/mpraja21.munding@gmail.com" method="POST">
+                <input type="hidden" name="_subject" value="Kritik & Saran Baru - Website PRAJA 21">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:14px;">
+                    <div>
+                        <label for="namaPengirim" style="display:block;font-size:13px;font-weight:600;margin-bottom:6px;">Nama Pengirim</label>
+                        <input type="text" id="namaPengirim" name="Nama" required placeholder="Nama Anda (atau Anonim)" style="width:100%;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px;font-size:14px;font-family:inherit;">
+                    </div>
+                    <div>
+                        <label for="kontakPengirim" style="display:block;font-size:13px;font-weight:600;margin-bottom:6px;">Email / No. WhatsApp (Opsional)</label>
+                        <input type="text" id="kontakPengirim" name="Kontak" placeholder="Agar pengurus bisa membalas" style="width:100%;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px;font-size:14px;font-family:inherit;">
+                    </div>
+                </div>
+                <div style="margin-bottom:14px;">
+                    <label for="kategoriPesan" style="display:block;font-size:13px;font-weight:600;margin-bottom:6px;">Kategori</label>
+                    <select id="kategoriPesan" name="Kategori" style="width:100%;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px;font-size:14px;font-family:inherit;background:#fff;">
+                        <option value="Saran & Ide Kegiatan">Saran &amp; Ide Kegiatan</option>
+                        <option value="Kritik & Evaluasi">Kritik &amp; Evaluasi</option>
+                        <option value="Kerja Sama / Sponsorship">Kerja Sama / Sponsorship</option>
+                        <option value="Lainnya">Lainnya</option>
+                    </select>
+                </div>
+                <div style="margin-bottom:16px;">
+                    <label for="isiPesan" style="display:block;font-size:13px;font-weight:600;margin-bottom:6px;">Pesan Kritik / Saran</label>
+                    <textarea id="isiPesan" name="Pesan" rows="4" required placeholder="Tuliskan kritik, saran, atau aspirasi Anda di sini..." style="width:100%;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px;font-size:14px;font-family:inherit;"></textarea>
+                </div>
+                <button type="submit" class="btn-primary" style="border:none;padding:12px 24px;cursor:pointer;font-size:14px;display:inline-flex;align-items:center;gap:8px;">
+                    <i class="fa-solid fa-paper-plane"></i> Kirim Kritik &amp; Saran
+                </button>
+            </form>
+        </div>
+
         <div class="map-box">
             <iframe
                 src="https://maps.google.com/maps?q=Desa%20Munding%20Bergas%20Kabupaten%20Semarang&t=&z=14&ie=UTF8&iwloc=&output=embed"
@@ -114,6 +153,8 @@
             <a href="berita.html">Berita</a>
             <a href="proker.html">Program Kerja</a>
             <a href="keuangan.html">Laporan Keuangan</a>
+            <a href="dokumen.html">Dokumen Resmi</a>
+            <a href="invoice.html">Buat Nota / Invoice</a>
             <a href="contact.html">Kontak</a>
         </div>
         <div class="footer-contact">
@@ -129,5 +170,6 @@
 </footer>
 
 <script src="js/navbar.js"></script>
+<a href="#" id="backToTop" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></a>
 </body>
 </html>
