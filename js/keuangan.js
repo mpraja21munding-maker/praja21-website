@@ -1695,7 +1695,7 @@ const transaksiKeuangan = [
     "kategori": "Jimpitan Harian",
     "tipe": "masuk",
     "nominal": 20000
-  },
+  }
 ];
 
 function formatRupiah(angka) {
