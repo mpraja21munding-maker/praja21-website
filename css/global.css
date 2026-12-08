@@ -781,3 +781,21 @@ footer {
         padding: 52px 0;
     }
 }
+
+/* === navbar no-wrap & mobile safety === */
+.navbar .container {
+    gap: 16px;
+}
+
+.navbar .logo {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.nav-menu ul {
+    gap: 4px;
+}
+
+.nav-menu a {
+    white-space: nowrap;
+}
