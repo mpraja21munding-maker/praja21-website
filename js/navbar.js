@@ -24,3 +24,10 @@ menuToggle.addEventListener("click", () => {
     navMenu.classList.toggle("active");
 
 });
+// Tombol kembali ke atas
+const backToTopBtn = document.getElementById("backToTop");
+if (backToTopBtn) {
+    window.addEventListener("scroll", () => {
+        backToTopBtn.classList.toggle("show", window.scrollY > 300);
+    });
+}
