@@ -1679,7 +1679,7 @@ const transaksiKeuangan = [
     "kategori": "Jimpitan Harian",
     "tipe": "masuk",
     "nominal": 31500
-  }
+  },
     {
     "tanggal": "2026-12-07",
     "bulan": "2026-12",
@@ -1687,7 +1687,7 @@ const transaksiKeuangan = [
     "kategori": "Jimpitan Harian",
     "tipe": "masuk",
     "nominal": 35500
-      }
+      },
     {
     "tanggal": "2026-12-08",
     "bulan": "2026-12",
@@ -1695,7 +1695,7 @@ const transaksiKeuangan = [
     "kategori": "Jimpitan Harian",
     "tipe": "masuk",
     "nominal": 20000
-  }
+  },
 ];
 
 function formatRupiah(angka) {
