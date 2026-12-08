@@ -1,5 +1,5 @@
 // =========================================================================
-// DATA LAPORAN KEUANGAN PRAJA 21 (PERIODE MEI - 6 DESEMBER 2026)
+// DATA LAPORAN KEUANGAN PRAJA 21 (PERIODE MEI - DESEMBER 2026)
 // Cara update dari Acode (Android):
 // Tambahkan atau ubah baris di dalam `transaksiKeuangan` di bawah ini.
 // Tipe: "masuk" atau "keluar" | Format bulan: "YYYY-MM"
@@ -12,7 +12,7 @@ const namaBulan = {
   "2026-09": "September 2026",
   "2026-10": "Oktober 2026",
   "2026-11": "November 2026",
-  "2026-12": "Desember 2026 (s.d. 6 Des)"
+  "2026-12": "Desember 2026"
 };
 
 const transaksiKeuangan = [
@@ -1680,15 +1680,15 @@ const transaksiKeuangan = [
     "tipe": "masuk",
     "nominal": 31500
   },
-    {
+  {
     "tanggal": "2026-12-07",
     "bulan": "2026-12",
     "keterangan": "Jimpitan Harian ( 7 Desember 2026)",
     "kategori": "Jimpitan Harian",
     "tipe": "masuk",
     "nominal": 35500
-      },
-    {
+  },
+  {
     "tanggal": "2026-12-08",
     "bulan": "2026-12",
     "keterangan": "Jimpitan Harian ( 8 Desember 2026)",
