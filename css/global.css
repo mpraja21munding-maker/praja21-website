@@ -546,3 +546,238 @@ footer{
     }
 
 }
+
+/* === visual polish & unified components === */
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+    color: var(--text);
+    line-height: 1.65;
+    background: var(--white);
+}
+
+.page-header {
+    min-height: 300px;
+    padding: 110px 20px 60px;
+    background:
+        linear-gradient(135deg, rgba(17, 17, 17, 0.78), rgba(91, 58, 41, 0.72)),
+        url("../assets/hero/hero-1.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+}
+
+.page-header h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+.page-header p {
+    font-size: clamp(15px, 2vw, 18px);
+    opacity: 0.92;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.section-tag {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: rgba(200, 162, 74, 0.14);
+    color: var(--secondary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    max-width: 720px;
+    color: #555555;
+    margin-top: 10px;
+    margin-bottom: 32px;
+    line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+    .page-header {
+        min-height: 240px;
+        padding: 96px 16px 44px;
+    }
+
+    section {
+        padding-top: 64px !important;
+        padding-bottom: 64px !important;
+    }
+
+    #hero {
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+    }
+}
+
+/* === modern unified UI layer (matching keuangan.html) === */
+:root {
+    --surface: #ffffff;
+    --surface-alt: #f8f9fb;
+    --border-soft: rgba(17, 17, 17, 0.06);
+    --shadow-modern: 0 10px 30px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 16px 36px rgba(0, 0, 0, 0.13);
+}
+
+body {
+    background: var(--surface);
+    color: var(--text);
+}
+
+/* Modern Navbar */
+.navbar {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.nav-menu a {
+    border-radius: 999px;
+    padding: 8px 14px;
+    transition: background var(--transition), color var(--transition);
+}
+
+.nav-menu a.active,
+.nav-menu a:hover {
+    background: rgba(200, 162, 74, 0.14);
+    color: var(--accent);
+}
+
+/* Consistent Modern Section Rhythm */
+main > section:not(#hero):not(.page-header),
+body > section:not(#hero):not(.page-header):not(.error-page):not(.news-hero) {
+    padding: 76px 0;
+}
+
+main > section:not(#hero):nth-of-type(even),
+body > section:not(#hero):not(.page-header):not(.error-page):not(.news-hero):nth-of-type(even) {
+    background: var(--surface-alt);
+}
+
+section h2 {
+    font-size: clamp(26px, 3.5vw, 36px);
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: -0.3px;
+    margin-bottom: 10px;
+}
+
+/* Unified Modern Cards across all pages */
+.stat-card,
+.news-card,
+.contact-card,
+.info-card,
+.history-card,
+.misi-card,
+.tujuan-card,
+.nilai-card,
+.meaning-item,
+.timeline-content,
+.leader-card,
+.tugas-card,
+.info-box,
+.anggota-info,
+.program-card,
+.rutin-item,
+.prinsip-card {
+    background: var(--surface);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-modern);
+    border: 1px solid var(--border-soft);
+    border-top: 4px solid var(--accent);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.stat-card:hover,
+.news-card:hover,
+.contact-card:hover,
+.info-card:hover,
+.history-card:hover,
+.misi-card:hover,
+.tujuan-card:hover,
+.nilai-card:hover,
+.meaning-item:hover,
+.leader-card:hover,
+.tugas-card:hover,
+.program-card:hover,
+.rutin-item:hover,
+.prinsip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+/* News cards keep clean top image without extra top border cutting the photo */
+.news-card {
+    border-top: 1px solid var(--border-soft);
+    overflow: hidden;
+}
+
+.news-card img {
+    transition: transform 0.4s ease;
+}
+
+.news-card:hover img {
+    transform: scale(1.04);
+}
+
+/* Modern Pill Badges */
+.status,
+.badge-rutin,
+.news-date {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.news-date {
+    background: rgba(200, 162, 74, 0.15);
+    color: var(--secondary);
+    margin-bottom: 8px;
+}
+
+/* Modern Buttons */
+.btn-primary,
+.btn-secondary {
+    border-radius: 10px;
+    font-weight: 600;
+    transition: transform var(--transition), box-shadow var(--transition), opacity var(--transition);
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
+}
+
+/* Gallery & Maps framing */
+.map-box iframe,
+.gallery-slider img,
+.news-image img {
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-modern);
+}
+
+/* Footer polish */
+footer {
+    border-top: 4px solid var(--accent);
+}
+
+@media (max-width: 768px) {
+    main > section:not(#hero):not(.page-header),
+    body > section:not(#hero):not(.page-header):not(.error-page):not(.news-hero) {
+        padding: 52px 0;
+    }
+}
