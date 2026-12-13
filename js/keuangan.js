@@ -1698,6 +1698,80 @@ const transaksiKeuangan = [
   }
 ];
 
+
+// =========================================================================
+// RINCIAN SUBKATEGORI PENGELUARAN (BARANG / KEBUTUHAN YANG DIBELI)
+// Cara update dari Acode:
+// Tambahkan item baru ke dalam array `rincianPengeluaran` di bawah ini.
+// Jika harga per item diketahui, isi `nominal` dengan angka (misal: 150000).
+// Jika masih berupa paket gabungan acara, isi `nominal: null` dan `catatanNominal`.
+// =========================================================================
+const rincianPengeluaran = [
+  {
+    tanggal: "2026-08-17",
+    bulan: "2026-08",
+    kegiatan: "Acara Tuguran & Doa Bersama Malam 17 Agustus",
+    subkategori: "Hadiah & Doorprize",
+    rincianBarang: "Doorprize dan hadiah perlombaan warga",
+    nominal: null,
+    catatanNominal: "Bagian dari total paket Rp935.100"
+  },
+  {
+    tanggal: "2026-08-17",
+    bulan: "2026-08",
+    kegiatan: "Acara Tuguran & Doa Bersama Malam 17 Agustus",
+    subkategori: "Dekorasi & Lingkungan",
+    rincianBarang: "Dekorasi acara, cat jalan, dan bendera jalan",
+    nominal: null,
+    catatanNominal: "Bagian dari total paket Rp935.100"
+  },
+  {
+    tanggal: "2026-10-01",
+    bulan: "2026-10",
+    kegiatan: "Acara Ulang Tahun PRAJA 21 & Camping di Basecamp Perantunan",
+    subkategori: "Perlengkapan & Logistik Camping",
+    rincianBarang: "Kebutuhan camping, perlengkapan kegiatan, dan operasional basecamp (kekurangan Rp143.500 diambilkan dari kas)",
+    nominal: 1421500,
+    catatanNominal: ""
+  }
+];
+
+function renderSubkategoriPengeluaran() {
+  const tbody = document.getElementById("tabelSubkategoriBody");
+  renderSubkategoriPengeluaran();
+  if (!tbody) return;
+
+  const elBulan = document.getElementById("filterBulan");
+  const filterBulan = elBulan ? elBulan.value : "all";
+
+  const filtered = rincianPengeluaran.filter((item) => {
+    return filterBulan === "all" || item.bulan === filterBulan;
+  });
+
+  if (filtered.length === 0) {
+    tbody.innerHTML = '<tr><td colspan="5" style="text-align:center;">Belum ada rincian barang pengeluaran untuk bulan ini.</td></tr>';
+    return;
+  }
+
+  tbody.innerHTML = filtered
+    .map((item) => {
+      const nominalCell =
+        typeof item.nominal === "number" && item.nominal > 0
+          ? `<span class="amount-keluar">${formatRupiah(item.nominal)}</span>`
+          : `<span class="subcat-note">${item.catatanNominal || "Sesuai total kegiatan"}</span>`;
+      return `
+        <tr>
+          <td>${item.tanggal}</td>
+          <td>${item.kegiatan}</td>
+          <td><span class="badge-subcat">${item.subkategori}</span></td>
+          <td>${item.rincianBarang}</td>
+          <td>${nominalCell}</td>
+        </tr>
+      `;
+    })
+    .join("");
+}
+
 function formatRupiah(angka) {
   return "Rp" + Number(angka).toLocaleString("id-ID");
 }
