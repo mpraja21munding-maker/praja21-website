@@ -135,3 +135,19 @@
     font-size: 14px;
     color: var(--text);
 }
+
+.badge-subcat {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(200, 162, 74, 0.16);
+    color: var(--secondary);
+}
+
+.subcat-note {
+    font-size: 13px;
+    color: #555;
+    font-style: italic;
+}
