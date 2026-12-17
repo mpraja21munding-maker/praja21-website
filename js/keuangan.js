@@ -1713,6 +1713,14 @@ const transaksiKeuangan = [
     "nominal": 17000
   },
   {
+    "tanggal": "2026-12-11",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (11 Desember 2026)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 16000
+  },
+  {
     "tanggal": "2026-12-12",
     "bulan": "2026-12",
     "keterangan": "Jimpitan Harian (12 Desember 2026)",
