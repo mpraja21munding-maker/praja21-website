@@ -1750,7 +1750,7 @@ const transaksiKeuangan = [
     "keterangan": "Jimpitan Harian (15 Desember 2026)",
     "kategori": "Jimpitan Harian",
     "tipe": "masuk",
-    "nominal": 28000
+    "nominal": 26000
   },
   {
     "tanggal": "2026-12-16",
@@ -1759,6 +1759,54 @@ const transaksiKeuangan = [
     "kategori": "Jimpitan Harian",
     "tipe": "masuk",
     "nominal": 55500
+  },
+  {
+    "tanggal": "2026-12-17",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (17 Desember 2026)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 16000
+  },
+  {
+    "tanggal": "2026-12-18",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (18 Desember 2026)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 14500
+  },
+  {
+    "tanggal": "2026-12-19",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (Libur)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 0
+  },
+  {
+    "tanggal": "2026-12-20",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (20 Desember 2026)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 33500
+  },
+  {
+    "tanggal": "2026-12-21",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (Libur)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 0
+  },
+  {
+    "tanggal": "2026-12-22",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (22 Desember 2026)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 26500
   }
 ];
 
@@ -1772,37 +1820,487 @@ const transaksiKeuangan = [
 // =========================================================================
 const rincianPengeluaran = [
   {
-    tanggal: "2026-08-17",
-    bulan: "2026-08",
-    kegiatan: "Acara Tuguran & Doa Bersama Malam 17 Agustus",
-    subkategori: "Hadiah & Doorprize",
-    rincianBarang: "Doorprize dan hadiah perlombaan warga",
-    nominal: null,
-    catatanNominal: "Bagian dari total paket Rp935.100"
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Dekorasi & Lingkungan",
+    "rincianBarang": "Bendera Plastik",
+    "nominal": 38000,
+    "catatanNominal": ""
   },
   {
-    tanggal: "2026-08-17",
-    bulan: "2026-08",
-    kegiatan: "Acara Tuguran & Doa Bersama Malam 17 Agustus",
-    subkategori: "Dekorasi & Lingkungan",
-    rincianBarang: "Dekorasi acara, cat jalan, dan bendera jalan",
-    nominal: null,
-    catatanNominal: "Bagian dari total paket Rp935.100"
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Dekorasi & Lingkungan",
+    "rincianBarang": "Benang",
+    "nominal": 10000,
+    "catatanNominal": ""
   },
   {
-    tanggal: "2026-10-01",
-    bulan: "2026-10",
-    kegiatan: "Acara Ulang Tahun PRAJA 21 & Camping di Basecamp Perantunan",
-    subkategori: "Perlengkapan & Logistik Camping",
-    rincianBarang: "Kebutuhan camping, perlengkapan kegiatan, dan operasional basecamp (kekurangan Rp143.500 diambilkan dari kas)",
-    nominal: 1421500,
-    catatanNominal: ""
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Dekorasi & Lingkungan",
+    "rincianBarang": "Cat Putih",
+    "nominal": 70000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Dekorasi & Lingkungan",
+    "rincianBarang": "Cat Hitam",
+    "nominal": 105000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Dekorasi & Lingkungan",
+    "rincianBarang": "Kuas",
+    "nominal": 14000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Tempat Tisue",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Baskom",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Nampan",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Telenan",
+    "nominal": 10000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Tumbler",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Pisau",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Toples",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Sotil",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Gelas",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Mangkok",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Tepak",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Gayung",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Wadah Bumbu",
+    "nominal": 10000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Teko",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Engkrak",
+    "nominal": 10000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Keset",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Lap",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Hanger",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Tempat Sabun",
+    "nominal": 6000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Celengan",
+    "nominal": 10000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Dekorasi & Lingkungan",
+    "rincianBarang": "Balon",
+    "nominal": 21000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Arang",
+    "nominal": 35000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Tusuk Sate",
+    "nominal": 14000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Dekorasi & Lingkungan",
+    "rincianBarang": "Double Tape",
+    "nominal": 8000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Gula",
+    "nominal": 29000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Telor",
+    "nominal": 27000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Masako",
+    "nominal": 5000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Beras",
+    "nominal": 80000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Tepung",
+    "nominal": 14000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Kopi Hitam",
+    "nominal": 34000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Kopi Goodday",
+    "nominal": 16000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Mie Instan",
+    "nominal": 31500,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Teh Kepyur",
+    "nominal": 4000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Teh Celup",
+    "nominal": 12000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Garam",
+    "nominal": 5000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Micin",
+    "nominal": 5000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Kebersihan",
+    "rincianBarang": "Sunlight",
+    "nominal": 5000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Kebersihan",
+    "rincianBarang": "Sabun Cair",
+    "nominal": 11000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Mentega",
+    "nominal": 20000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Saus Sambal",
+    "nominal": 16000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Saus Tomat",
+    "nominal": null,
+    "catatanNominal": "-"
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Boncabe",
+    "nominal": 8000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Kecap",
+    "nominal": 24000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Hadiah & Doorprize",
+    "rincianBarang": "Permen",
+    "nominal": 28000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Sosis",
+    "nominal": 38000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Konsumsi & Bahan Acara",
+    "rincianBarang": "Bakso",
+    "nominal": 60000,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-08-17",
+    "bulan": "2026-08",
+    "kegiatan": "Acara Tuguran & Doa Bersama Malam 17 Agustus 2026",
+    "subkategori": "Administrasi & Cetak",
+    "rincianBarang": "Print & FC",
+    "nominal": 11600,
+    "catatanNominal": ""
+  },
+  {
+    "tanggal": "2026-10-01",
+    "bulan": "2026-10",
+    "kegiatan": "Acara Ulang Tahun PRAJA 21 & Camping di Basecamp Perantunan",
+    "subkategori": "Perlengkapan & Logistik Camping",
+    "rincianBarang": "Kebutuhan camping, perlengkapan kegiatan, dan operasional basecamp (kekurangan Rp143.500 diambilkan dari kas)",
+    "nominal": 1421500,
+    "catatanNominal": ""
   }
 ];
 
 function renderSubkategoriPengeluaran() {
   const tbody = document.getElementById("tabelSubkategoriBody");
-  renderSubkategoriPengeluaran();
+  const tfoot = document.getElementById("tabelSubkategoriFoot");
   if (!tbody) return;
 
   const elBulan = document.getElementById("filterBulan");
@@ -1814,15 +2312,18 @@ function renderSubkategoriPengeluaran() {
 
   if (filtered.length === 0) {
     tbody.innerHTML = '<tr><td colspan="5" style="text-align:center;">Belum ada rincian barang pengeluaran untuk bulan ini.</td></tr>';
+    if (tfoot) tfoot.innerHTML = "";
     return;
   }
 
+  let totalSub = 0;
   tbody.innerHTML = filtered
     .map((item) => {
-      const nominalCell =
-        typeof item.nominal === "number" && item.nominal > 0
-          ? `<span class="amount-keluar">${formatRupiah(item.nominal)}</span>`
-          : `<span class="subcat-note">${item.catatanNominal || "Sesuai total kegiatan"}</span>`;
+      const hasNom = typeof item.nominal === "number" && item.nominal > 0;
+      if (hasNom) totalSub += item.nominal;
+      const nominalCell = hasNom
+        ? `<span class="amount-keluar">${formatRupiah(item.nominal)}</span>`
+        : `<span class="subcat-note">${item.catatanNominal || "-"}</span>`;
       return `
         <tr>
           <td>${item.tanggal}</td>
@@ -1834,6 +2335,15 @@ function renderSubkategoriPengeluaran() {
       `;
     })
     .join("");
+
+  if (tfoot) {
+    tfoot.innerHTML = `
+      <tr style="background:#f8f9fb;font-weight:700;">
+        <td colspan="4" style="text-align:right;">Total Rincian Ditampilkan (${filtered.length} item)</td>
+        <td class="amount-keluar">${formatRupiah(totalSub)}</td>
+      </tr>
+    `;
+  }
 }
 
 function formatRupiah(angka) {
