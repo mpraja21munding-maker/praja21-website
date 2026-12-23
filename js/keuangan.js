@@ -2458,11 +2458,12 @@ function initKeuangan() {
   populateFilters();
   renderRekapJimpitan();
   renderKeuangan();
+  renderSubkategoriPengeluaran();
 
   const elBulan = document.getElementById("filterBulan");
   const elTipe = document.getElementById("filterTipe");
   const elKat = document.getElementById("filterKategori");
-  if (elBulan) elBulan.addEventListener("change", renderKeuangan);
+  if (elBulan) elBulan.addEventListener("change", () => { renderKeuangan(); renderSubkategoriPengeluaran(); });
   if (elTipe) elTipe.addEventListener("change", renderKeuangan);
   if (elKat) elKat.addEventListener("change", renderKeuangan);
 }
