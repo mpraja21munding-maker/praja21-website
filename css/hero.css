@@ -279,3 +279,60 @@
     0%, 100% { transform: translate(-50%, 0); }
     50% { transform: translate(-50%, 6px); }
 }
+
+/* === REVISI v4: HERO LEBIH CERAH & TEKS PRAJA 21 PUTIH MENGKILAP === */
+#hero {
+    background:
+        radial-gradient(circle at 18% 22%, rgba(226, 189, 98, 0.28), transparent 46%),
+        radial-gradient(circle at 82% 76%, rgba(122, 80, 56, 0.45), transparent 50%),
+        radial-gradient(circle at 50% 45%, rgba(56, 52, 68, 0.45), transparent 72%),
+        linear-gradient(155deg, #1f1d24 0%, #272226 48%, #302621 100%);
+}
+
+.hero-orb-1 {
+    background: rgba(226, 189, 98, 0.42);
+}
+
+.hero-orb-2 {
+    background: rgba(128, 84, 58, 0.56);
+}
+
+.hero-content h1 {
+    color: #ffffff;
+    background: linear-gradient(
+        110deg,
+        #ffffff 0%,
+        #ffffff 36%,
+        #f8e6a8 48%,
+        #ffffff 54%,
+        #ffffff 100%
+    );
+    background-size: 240% 100%;
+    background-position: 180% 0;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 6px 24px rgba(255, 255, 255, 0.14));
+    animation: prajaShine 3.8s ease-in-out infinite;
+}
+
+@keyframes prajaShine {
+    0% { background-position: 180% 0; }
+    60%, 100% { background-position: -60% 0; }
+}
+
+.btn-primary {
+    border-radius: 8px;
+}
+
+.btn-secondary {
+    border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-content h1 {
+        animation: none;
+        background: none;
+        -webkit-text-fill-color: #ffffff;
+    }
+}

@@ -625,3 +625,243 @@ footer {
         grid-template-columns: repeat(4, 1fr);
     }
 }
+
+/* === REVISI v4: TEMA LEBIH CERAH, FRAME BATIK & FOOTER 2 KOLOM === */
+:root {
+    --primary: #1e1c21;
+    --primary-soft: #2c2725;
+    --secondary: #6d4732;
+    --accent: #c8a24a;
+    --accent-light: #ecd184;
+    --surface: #fdfcfa;
+    --surface-card: #ffffff;
+    --surface-alt: #f5f3ee;
+}
+
+body {
+    background: var(--surface);
+}
+
+/* Navbar sedikit lebih cerah dan hangat */
+.navbar {
+    background: rgba(34, 30, 29, 0.78);
+    border-color: rgba(218, 182, 92, 0.36);
+}
+
+.navbar.scrolled {
+    background: rgba(28, 25, 25, 0.92);
+}
+
+/* Page header sedikit lebih cerah */
+.page-header {
+    background:
+        radial-gradient(circle at 20% 20%, rgba(218, 182, 92, 0.24), transparent 50%),
+        radial-gradient(circle at 82% 75%, rgba(122, 80, 56, 0.44), transparent 54%),
+        linear-gradient(145deg, #211e24 0%, #2a2422 55%, #312722 100%);
+}
+
+/* Footer sedikit lebih cerah + Navigasi 2 kolom menyamping */
+footer {
+    background:
+        radial-gradient(circle at 12% 10%, rgba(200, 162, 74, 0.12), transparent 45%),
+        #1a1e26;
+}
+
+.footer-menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 24px;
+    row-gap: 10px;
+    align-content: start;
+}
+
+.footer-menu h4 {
+    grid-column: 1 / -1;
+    margin-bottom: 6px;
+}
+
+.footer-menu a {
+    margin-bottom: 0;
+}
+
+/* === FRAME BATIK SUDUT UNTUK CARD & BUTTON PERSEGI PANJANG === */
+.batik-card {
+    position: relative;
+    background: var(--surface-card);
+    border-radius: 14px;
+    border: 1.5px solid rgba(200, 162, 74, 0.38);
+    box-shadow: 0 12px 30px rgba(28, 24, 18, 0.06);
+    padding: 28px;
+    overflow: hidden;
+    transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.batik-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 38px rgba(28, 24, 18, 0.11);
+    border-color: rgba(200, 162, 74, 0.72);
+}
+
+/* 4-corner traditional batik L-frame SVG ornament */
+.batik-card::before,
+.batik-card::after {
+    content: "";
+    position: absolute;
+    inset: 7px;
+    pointer-events: none;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+
+.batik-card::before {
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Cpath d='M1 19V1h18' fill='none' stroke='%23c8a24a' stroke-width='2'/%3E%3Cpath d='M5 13V5h8' fill='none' stroke='%23c8a24a' stroke-width='1.2' opacity='.8'/%3E%3Ccircle cx='5' cy='5' r='1.8' fill='%23c8a24a'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Cpath d='M7 1h18v18' fill='none' stroke='%23c8a24a' stroke-width='2'/%3E%3Cpath d='M13 5h8v8' fill='none' stroke='%23c8a24a' stroke-width='1.2' opacity='.8'/%3E%3Ccircle cx='21' cy='5' r='1.8' fill='%23c8a24a'/%3E%3C/svg%3E");
+    background-position: top left, top right;
+}
+
+.batik-card::after {
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Cpath d='M1 7v18h18' fill='none' stroke='%23c8a24a' stroke-width='2'/%3E%3Cpath d='M5 13v8h8' fill='none' stroke='%23c8a24a' stroke-width='1.2' opacity='.8'/%3E%3Ccircle cx='5' cy='21' r='1.8' fill='%23c8a24a'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' viewBox='0 0 26 26'%3E%3Cpath d='M7 25h18V7' fill='none' stroke='%23c8a24a' stroke-width='2'/%3E%3Cpath d='M13 21h8v-8' fill='none' stroke='%23c8a24a' stroke-width='1.2' opacity='.8'/%3E%3Ccircle cx='21' cy='21' r='1.8' fill='%23c8a24a'/%3E%3C/svg%3E");
+    background-position: bottom left, bottom right;
+}
+
+.batik-card > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* Rectangular buttons with subtle batik corner frame */
+.btn-primary,
+.btn-secondary,
+.btn-batik {
+    position: relative;
+    border-radius: 8px !important;
+    overflow: hidden;
+    background-repeat: no-repeat;
+}
+
+.btn-primary::before,
+.btn-secondary::before,
+.btn-batik::before,
+.btn-primary::after,
+.btn-secondary::after,
+.btn-batik::after {
+    content: "";
+    position: absolute;
+    inset: 3px;
+    pointer-events: none;
+    background-repeat: no-repeat;
+}
+
+.btn-primary::before,
+.btn-secondary::before,
+.btn-batik::before {
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M1 9V1h8' fill='none' stroke='%23f7e7b3' stroke-width='1.6'/%3E%3Ccircle cx='3.4' cy='3.4' r='1' fill='%23f7e7b3'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M3 1h8v8' fill='none' stroke='%23f7e7b3' stroke-width='1.6'/%3E%3Ccircle cx='8.6' cy='3.4' r='1' fill='%23f7e7b3'/%3E%3C/svg%3E");
+    background-position: top left, top right;
+}
+
+.btn-primary::after,
+.btn-secondary::after,
+.btn-batik::after {
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M1 3v8h8' fill='none' stroke='%23f7e7b3' stroke-width='1.6'/%3E%3Ccircle cx='3.4' cy='8.6' r='1' fill='%23f7e7b3'/%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M3 11h8V3' fill='none' stroke='%23f7e7b3' stroke-width='1.6'/%3E%3Ccircle cx='8.6' cy='8.6' r='1' fill='%23f7e7b3'/%3E%3C/svg%3E");
+    background-position: bottom left, bottom right;
+}
+
+/* Proker Modern Grid */
+.proker-modern-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+.proker-item-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 24px 22px;
+}
+
+.proker-item-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(200, 162, 74, 0.2), rgba(200, 162, 74, 0.08));
+    border: 1px solid rgba(200, 162, 74, 0.35);
+    color: #9e7420;
+    font-size: 21px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.proker-item-card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--primary);
+    margin: 0;
+    line-height: 1.35;
+}
+
+/* Profile Consolidated Clean List inside Batik Card */
+.profile-single-card h3 {
+    font-size: 20px;
+    color: var(--primary);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-single-card h3 i {
+    color: var(--accent);
+}
+
+.profile-clean-list {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.profile-clean-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 14px;
+    background: #faf8f3;
+    border-radius: 10px;
+    border: 1px solid rgba(200, 162, 74, 0.22);
+    font-size: 15px;
+    color: #2c2d33;
+    line-height: 1.55;
+}
+
+.profile-clean-list li i {
+    color: #a97f26;
+    margin-top: 4px;
+    flex-shrink: 0;
+    width: 18px;
+    text-align: center;
+}
+
+.profile-clean-list.two-col {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.profile-visi-highlight {
+    background: linear-gradient(135deg, rgba(200, 162, 74, 0.16), rgba(200, 162, 74, 0.06));
+    border: 1px solid rgba(200, 162, 74, 0.36);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 22px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--primary);
+}
