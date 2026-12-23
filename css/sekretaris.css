@@ -1,0 +1,408 @@
+.sekretaris-section {
+    padding: 48px 0 72px;
+}
+
+.sek-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.sek-tab {
+    border: 1px solid #e2e4ea;
+    background: #fff;
+    color: #333;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+
+.sek-tab:hover {
+    border-color: #c8a24a;
+    color: #111;
+}
+
+.sek-tab.active {
+    background: #171717;
+    color: #f0cf7b;
+    border-color: #171717;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.sek-panel {
+    display: none;
+}
+
+.sek-panel.active {
+    display: block;
+}
+
+.acara-editor-box {
+    background: #faf6eb;
+    border: 1px solid rgba(200, 162, 74, 0.4);
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 14px;
+}
+
+.btn-save-histori {
+    width: 100%;
+    background: #c8a24a;
+    color: #111;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 6px;
+}
+
+.btn-save-histori:hover {
+    background: #b58d35;
+}
+
+.catat-status {
+    font-size: 13px;
+    color: #2e7d32;
+    font-weight: 600;
+    margin-top: 8px;
+    text-align: center;
+}
+
+/* === FORMAL LETTER SHEET (KHUSUS TIMES NEW ROMAN) === */
+.tnr-sheet {
+    font-family: "Times New Roman", Times, Georgia, serif !important;
+    background: #ffffff;
+    color: #000000;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 36px 40px;
+    font-size: 12pt;
+    line-height: 1.35;
+}
+
+.tnr-sheet * {
+    font-family: "Times New Roman", Times, Georgia, serif !important;
+}
+
+.tnr-kop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    border-bottom: 3px double #000;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+}
+
+.kop-logo-left,
+.kop-logo-right {
+    width: 68px;
+    height: 68px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.tnr-kop-center {
+    flex: 1;
+    text-align: center;
+}
+
+.kop-org {
+    font-size: 14pt;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+.kop-div {
+    font-size: 12pt;
+    font-weight: bold;
+    margin-top: 2px;
+}
+
+.kop-addr,
+.kop-contact {
+    font-size: 10pt;
+    margin-top: 2px;
+}
+
+.tnr-date {
+    text-align: right;
+    margin-bottom: 14px;
+    font-size: 12pt;
+}
+
+.tnr-meta {
+    border-collapse: collapse;
+    margin-bottom: 16px;
+    font-size: 12pt;
+}
+
+.tnr-meta td {
+    padding: 1px 0;
+    vertical-align: top;
+}
+
+.tnr-meta td:first-child {
+    width: 82px;
+}
+
+.tnr-meta td:nth-child(2) {
+    width: 14px;
+}
+
+.tnr-tujuan {
+    margin-bottom: 16px;
+    font-size: 12pt;
+}
+
+.tnr-body p {
+    text-align: justify;
+    margin-bottom: 10px;
+    font-size: 12pt;
+}
+
+.tnr-body p.salam {
+    font-style: italic;
+}
+
+.tnr-detail-table {
+    border-collapse: collapse;
+    margin: 10px 0 14px 28px;
+    font-size: 12pt;
+}
+
+.tnr-detail-table td {
+    padding: 2px 0;
+    vertical-align: top;
+}
+
+.tnr-detail-table td:first-child {
+    width: 145px;
+}
+
+.tnr-detail-table td:nth-child(2) {
+    width: 14px;
+}
+
+.tnr-sign-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 28px;
+    text-align: center;
+    font-size: 12pt;
+}
+
+.tnr-sign-grid.single {
+    grid-template-columns: 1fr;
+    max-width: 260px;
+    margin-left: auto;
+}
+
+.tnr-sign-space {
+    height: 62px;
+}
+
+.tnr-sign-name {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* === HISTORI PENOMORAN === */
+.histori-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.histori-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.stat-pill {
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: #f3f4f6;
+    font-size: 13px;
+}
+
+.stat-pill.gold {
+    background: rgba(200, 162, 74, 0.18);
+    color: #5b3a29;
+}
+
+.table-wrapper {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    overflow-x: auto;
+}
+
+.finance-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 720px;
+}
+
+.finance-table th,
+.finance-table td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+    font-size: 13.5px;
+}
+
+.finance-table th {
+    background: #171717;
+    color: #fff;
+}
+
+.badge-kode {
+    display: inline-block;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    background: rgba(200, 162, 74, 0.16);
+    color: #5b3a29;
+}
+
+/* === DOKUMEN GRID === */
+.doc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.doc-card {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-top: 4px solid #c8a24a;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.doc-card .doc-icon {
+    font-size: 28px;
+    color: #5b3a29;
+    margin-bottom: 14px;
+}
+
+.doc-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.doc-card p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.doc-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.doc-actions a {
+    flex: 1;
+    text-align: center;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.btn-view {
+    background: #171717;
+    color: #fff;
+}
+
+.btn-dl {
+    background: rgba(200, 162, 74, 0.18);
+    color: #5b3a29;
+}
+
+@media (max-width: 640px) {
+    .tnr-sheet {
+        padding: 20px 16px;
+        font-size: 10.5pt;
+    }
+
+    .kop-logo-left,
+    .kop-logo-right {
+        width: 48px;
+        height: 48px;
+    }
+
+    .kop-org {
+        font-size: 11pt;
+    }
+
+    .tnr-detail-table {
+        margin-left: 8px;
+    }
+}
+
+@media print {
+    header.navbar,
+    .page-header,
+    .sek-tabs,
+    .form-panel,
+    .preview-header,
+    #tab-histori,
+    #tab-dokumen,
+    footer#footer,
+    #backToTop {
+        display: none !important;
+    }
+
+    #tab-permohonan {
+        display: block !important;
+    }
+
+    .sekretaris-section {
+        padding: 0 !important;
+    }
+
+    .builder-grid {
+        display: block !important;
+    }
+
+    .preview-panel {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+    }
+
+    .tnr-sheet {
+        border: none !important;
+        padding: 10mm 12mm !important;
+        border-radius: 0 !important;
+    }
+}

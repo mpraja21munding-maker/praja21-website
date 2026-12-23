@@ -258,3 +258,123 @@
     font-size: 15px;
     font-weight: 600;
 }
+.unit-logo-img {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 14px;
+    flex-shrink: 0;
+    background: #fff;
+    border: 1px solid rgba(200, 162, 74, 0.35);
+    padding: 2px;
+}
+
+.presidium-logo-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.presidium-logo-wrap img {
+    width: 112px;
+    height: 112px;
+    object-fit: cover;
+    border-radius: 22px;
+    background: #fff;
+    border: 2px solid rgba(200, 162, 74, 0.55);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+    padding: 4px;
+}
+
+/* === Unified Single Presidium Card (Ketua & Wakil) === */
+.presidium-single-card {
+    max-width: 720px;
+    margin: 0 auto;
+    background: linear-gradient(155deg, #171717 0%, #2a2118 100%);
+    color: #fff;
+    border-radius: 24px;
+    padding: 30px 28px;
+    border: 1.5px solid rgba(200, 162, 74, 0.5);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.14);
+}
+
+.presidium-card-head {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 22px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid rgba(200, 162, 74, 0.28);
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.presidium-card-logo {
+    width: 84px;
+    height: 84px;
+    object-fit: cover;
+    border-radius: 18px;
+    background: #fff;
+    padding: 4px;
+    border: 2px solid rgba(200, 162, 74, 0.65);
+    flex-shrink: 0;
+}
+
+.presidium-card-head h3 {
+    font-size: 24px;
+    margin-bottom: 2px;
+    color: #fff;
+}
+
+.presidium-sub {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.presidium-members {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.presidium-member {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(200, 162, 74, 0.25);
+    border-radius: 16px;
+    padding: 16px 18px;
+}
+
+.presidium-member .exec-avatar {
+    width: 56px;
+    height: 56px;
+    margin: 0;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.presidium-member h4 {
+    font-size: 19px;
+    margin-bottom: 2px;
+    color: #fff;
+}
+
+.presidium-member span {
+    font-size: 13px;
+    color: #f0cf7b;
+    font-weight: 500;
+}
+
+@media (max-width: 600px) {
+    .presidium-card-head {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .presidium-members {
+        grid-template-columns: 1fr;
+    }
+}
