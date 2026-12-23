@@ -1,0 +1,216 @@
+.recipient-row {
+    display: grid;
+    grid-template-columns: 1.3fr 1.2fr auto;
+    gap: 8px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.recipient-row input {
+    padding: 8px 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 13px;
+    width: 100%;
+}
+
+.surat-sheet {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 32px;
+    background: #ffffff;
+    color: #111111;
+    margin-bottom: 24px;
+    font-size: 13.5px;
+    line-height: 1.65;
+}
+
+.surat-sheet:last-child {
+    margin-bottom: 0;
+}
+
+.surat-kop {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    border-bottom: 3px double #111111;
+    padding-bottom: 14px;
+    margin-bottom: 18px;
+}
+
+.surat-kop img {
+    width: 62px;
+    height: 62px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.surat-kop-text {
+    flex: 1;
+    text-align: center;
+}
+
+.surat-kop-text h3 {
+    font-size: 18px;
+    letter-spacing: 0.5px;
+    margin-bottom: 2px;
+    color: #111111;
+}
+
+.surat-kop-text .sub {
+    font-size: 13px;
+    font-weight: 700;
+    color: #5b3a29;
+}
+
+.surat-kop-text p {
+    font-size: 11.5px;
+    color: #444444;
+    line-height: 1.35;
+}
+
+.surat-date-line {
+    text-align: right;
+    margin-bottom: 12px;
+    font-size: 13px;
+}
+
+.surat-meta-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 14px;
+    font-size: 13px;
+}
+
+.surat-meta-table td {
+    padding: 2px 0;
+    vertical-align: top;
+}
+
+.surat-meta-table td:first-child {
+    width: 90px;
+    font-weight: 600;
+}
+
+.surat-meta-table td:nth-child(2) {
+    width: 14px;
+}
+
+.surat-kepada {
+    margin-bottom: 14px;
+    font-size: 13px;
+}
+
+.surat-kepada ul {
+    margin: 4px 0 0 18px;
+    list-style: decimal;
+}
+
+.surat-kepada li {
+    margin-bottom: 2px;
+}
+
+.surat-body p {
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+.surat-due-box {
+    background: #faf6eb;
+    border-left: 4px solid #c8a24a;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin: 12px 0 14px;
+    font-size: 13px;
+}
+
+.surat-pay-box {
+    background: #f8f9fb;
+    border: 1px solid #e5e7eb;
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin: 10px 0 14px;
+    font-size: 12.5px;
+}
+
+.surat-sign-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 28px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.surat-sign-grid.single {
+    grid-template-columns: 1fr;
+    max-width: 260px;
+    margin-left: auto;
+}
+
+.surat-sign-space {
+    height: 60px;
+}
+
+.surat-sign-name {
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+    .recipient-row {
+        grid-template-columns: 1fr;
+    }
+
+    .surat-sheet {
+        padding: 20px 16px;
+    }
+
+    .surat-kop {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media print {
+    header.navbar,
+    .page-header,
+    .form-panel,
+    .preview-header,
+    footer#footer,
+    #backToTop {
+        display: none !important;
+    }
+
+    body {
+        background: #fff !important;
+    }
+
+    .invoice-builder {
+        padding: 0 !important;
+    }
+
+    .builder-grid {
+        display: block !important;
+    }
+
+    .preview-panel {
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+    }
+
+    .surat-sheet {
+        border: none !important;
+        border-radius: 0 !important;
+        padding: 16px 20px !important;
+        margin: 0 !important;
+        page-break-after: always;
+        break-after: page;
+    }
+
+    .surat-sheet:last-child {
+        page-break-after: auto;
+        break-after: auto;
+    }
+}
