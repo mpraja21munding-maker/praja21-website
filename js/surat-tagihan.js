@@ -59,7 +59,15 @@ function renderRecipientsEditor() {
     btn.addEventListener("click", (e) => {
       if (recipients.length <= 1) return;
       recipients.splice(Number(e.target.dataset.rremove), 1);
-      renderRecipientsEditor();
+      const stNoEl = document.getElementById("stNomor");
+  if (stNoEl && typeof prajaBuildNomorSurat === "function") {
+    stNoEl.value = prajaBuildNomorSurat({
+      kodeSurat: "Pm",
+      kodeDivisi: "Br",
+      tanggal: elTgl ? elTgl.value : ""
+    });
+  }
+  renderRecipientsEditor();
       renderPreview();
     });
   });

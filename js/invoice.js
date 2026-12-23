@@ -37,7 +37,15 @@ function renderItemInputs() {
       const i = Number(e.target.dataset.remove);
       if (invoiceItems.length > 1) {
         invoiceItems.splice(i, 1);
-        renderItemInputs();
+        const noEl = document.getElementById("inpNomor");
+  if (noEl && typeof prajaBuildNomorSurat === "function") {
+    noEl.value = prajaBuildNomorSurat({
+      kodeSurat: "Nov",
+      kodeDivisi: "Br",
+      tanggal: tglEl ? tglEl.value : ""
+    });
+  }
+  renderItemInputs();
         updatePreview();
       }
     });
