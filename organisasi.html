@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Struktur Organisasi | PRAJA 21</title>
 
-    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/global.css?v=3">
     <link rel="stylesheet" href="css/organization.css">
-    <link rel="stylesheet" href="css/organization-component.css">
+    <link rel="stylesheet" href="css/organization-component.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
@@ -33,7 +33,7 @@
                 <li><a href="contact.html">Kontak</a></li>
             </ul>
         </nav>
-        <div class="menu-toggle">
+        <div class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
             <i class="fa-solid fa-bars"></i>
         </div>
     </div>
@@ -79,6 +79,225 @@
 
 <section id="struktur">
     <div class="container">
+
+        <!-- BAGAN STRUKTUR ORGANISASI (FLOWCHART INTERAKTIF) -->
+        <div class="org-header">
+            <span class="section-tag">Bagan Organisasi</span>
+            <h2>Bagan Struktur PRAJA 21</h2>
+            <p class="section-description">
+                Alur koordinasi kepengurusan Periode 2026–2027 dari tingkat Presidium, Pengurus Harian &amp; Penasihat, hingga seluruh divisi dan anggota aktif.
+            </p>
+        </div>
+
+        <div class="org-flowchart-wrap">
+            <p class="flow-hint">
+                <i class="fa-solid fa-circle-info"></i> Klik tanda panah pada setiap divisi atau kotak anggota untuk membuka daftar lengkap.
+            </p>
+
+            <div class="org-flowchart">
+                <!-- LEVEL 1: PRESIDIUM -->
+                <div class="flow-node presidium">
+                    <div class="flow-presidium-top">
+                        <img src="assets/logo/logo-praja21.png" alt="Logo PRAJA 21" class="flow-logo" style="padding:4px;">
+                        <img src="assets/logo/logo-presidium.jpg" alt="Logo Presidium" class="flow-logo">
+                        <div style="text-align:left;">
+                            <span class="flow-role-pill">Pimpinan Organisasi</span>
+                            <h4>Presidium PRAJA 21</h4>
+                        </div>
+                    </div>
+                    <div class="flow-presidium-pair">
+                        <div class="flow-pair-item">
+                            <strong>Azza</strong>
+                            <span>Ketua</span>
+                        </div>
+                        <div class="flow-pair-item">
+                            <strong>Denis</strong>
+                            <span>Wakil Ketua</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flow-stem" aria-hidden="true"></div>
+
+                <!-- LEVEL 2: SEKRETARIS, BENDAHARA, PENASIHAT -->
+                <div class="flow-row-wrap">
+                    <div class="flow-grid three">
+                        <div class="flow-branch">
+                            <div class="flow-node">
+                                <div class="flow-node-head">
+                                    <img src="assets/logo/logo-sekretaris.jpg" alt="Logo Sekretaris" class="flow-logo" loading="lazy">
+                                    <div>
+                                        <h4>Sekretaris</h4>
+                                        <span class="flow-node-sub">Lala &amp; Akip</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flow-branch">
+                            <div class="flow-node">
+                                <div class="flow-node-head">
+                                    <img src="assets/logo/logo-bendahara.jpg" alt="Logo Bendahara" class="flow-logo" loading="lazy">
+                                    <div>
+                                        <h4>Bendahara</h4>
+                                        <span class="flow-node-sub">Diva &amp; Ais</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flow-branch">
+                            <div class="flow-node">
+                                <div class="flow-node-head">
+                                    <img src="assets/logo/logo-penasihat.jpg" alt="Logo Penasihat" class="flow-logo" loading="lazy">
+                                    <div>
+                                        <h4>Penasihat</h4>
+                                        <span class="flow-node-sub">Latif &amp; Mei</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flow-stem" aria-hidden="true"></div>
+
+                <!-- LEVEL 3: DIVISI-DIVISI (DROPDOWN ANGGOTA) -->
+                <div class="flow-row-wrap four-col-bar">
+                    <div class="flow-grid four">
+                        <!-- Humas & Eksternal -->
+                        <div class="flow-branch">
+                            <div class="flow-node division-node">
+                                <button type="button" class="flow-div-toggle" aria-expanded="false">
+                                    <div class="flow-div-info">
+                                        <img src="assets/logo/logo-humas.jpg" alt="Logo Humas" class="flow-logo" loading="lazy">
+                                        <div>
+                                            <h4>Humas &amp; Eksternal</h4>
+                                            <span class="flow-leader-name"><i class="fa-solid fa-user-tie"></i> Umri</span>
+                                        </div>
+                                    </div>
+                                    <span class="flow-chevron" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span>
+                                </button>
+                                <div class="flow-dropdown">
+                                    <ul class="flow-dropdown-list">
+                                        <li><span>1. Umri</span><span class="role-mini">Ketua Divisi</span></li>
+                                        <li><span>2. Zuka</span></li>
+                                        <li><span>3. Rifky</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- PSDM -->
+                        <div class="flow-branch">
+                            <div class="flow-node division-node">
+                                <button type="button" class="flow-div-toggle" aria-expanded="false">
+                                    <div class="flow-div-info">
+                                        <img src="assets/logo/logo-psdm.jpg" alt="Logo PSDM" class="flow-logo" loading="lazy">
+                                        <div>
+                                            <h4>PSDM</h4>
+                                            <span class="flow-leader-name"><i class="fa-solid fa-user-tie"></i> Latif</span>
+                                        </div>
+                                    </div>
+                                    <span class="flow-chevron" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span>
+                                </button>
+                                <div class="flow-dropdown">
+                                    <ul class="flow-dropdown-list">
+                                        <li><span>1. Latif</span><span class="role-mini">Ketua Divisi</span></li>
+                                        <li><span>2. Mei</span></li>
+                                        <li><span>3. Anggun</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Perlengkapan -->
+                        <div class="flow-branch">
+                            <div class="flow-node division-node">
+                                <button type="button" class="flow-div-toggle" aria-expanded="false">
+                                    <div class="flow-div-info">
+                                        <img src="assets/logo/logo-perlengkapan.jpg" alt="Logo Perlengkapan" class="flow-logo" loading="lazy">
+                                        <div>
+                                            <h4>Perlengkapan</h4>
+                                            <span class="flow-leader-name"><i class="fa-solid fa-user-tie"></i> Fauzi</span>
+                                        </div>
+                                    </div>
+                                    <span class="flow-chevron" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span>
+                                </button>
+                                <div class="flow-dropdown">
+                                    <ul class="flow-dropdown-list">
+                                        <li><span>1. Fauzi</span><span class="role-mini">Ketua Divisi</span></li>
+                                        <li><span>2. Bintang</span></li>
+                                        <li><span>3. Putri</span></li>
+                                        <li><span>4. Sakhi</span></li>
+                                        <li><span>5. Desi</span></li>
+                                        <li><span>6. Naura</span></li>
+                                        <li><span>7. Daris</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Media & Informasi -->
+                        <div class="flow-branch">
+                            <div class="flow-node division-node">
+                                <button type="button" class="flow-div-toggle" aria-expanded="false">
+                                    <div class="flow-div-info">
+                                        <img src="assets/logo/logo-medinfo.jpg" alt="Logo Medinfo" class="flow-logo" loading="lazy">
+                                        <div>
+                                            <h4>Media &amp; Informasi</h4>
+                                            <span class="flow-leader-name"><i class="fa-solid fa-user-tie"></i> Arya</span>
+                                        </div>
+                                    </div>
+                                    <span class="flow-chevron" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span>
+                                </button>
+                                <div class="flow-dropdown">
+                                    <ul class="flow-dropdown-list">
+                                        <li><span>1. Arya</span><span class="role-mini">Ketua Divisi</span></li>
+                                        <li><span>2. Dika</span></li>
+                                        <li><span>3. Luluk</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flow-stem" aria-hidden="true"></div>
+
+                <!-- LEVEL 4: ANGGOTA AKTIF -->
+                <div class="flow-node anggota-node">
+                    <button type="button" class="flow-div-toggle" aria-expanded="false">
+                        <div class="flow-div-info">
+                            <div style="width:42px;height:42px;border-radius:12px;background:rgba(200,162,74,0.16);color:#8b671b;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;">
+                                <i class="fa-solid fa-users"></i>
+                            </div>
+                            <div>
+                                <h4>Anggota Aktif PRAJA 21</h4>
+                                <span class="flow-node-sub">10 pemuda terdaftar di luar pengurus harian &amp; divisi</span>
+                            </div>
+                        </div>
+                        <span class="flow-chevron" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span>
+                    </button>
+                    <div class="flow-dropdown">
+                        <div class="flow-anggota-chips">
+                            <span>Afik</span>
+                            <span>Agus</span>
+                            <span>Alex</span>
+                            <span>Alma</span>
+                            <span>Angga</span>
+                            <span>Dimas</span>
+                            <span>Fani</span>
+                            <span>Shafa</span>
+                            <span>Tya</span>
+                            <span>Vio</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- DAFTAR DETAIL SUSUNAN PENGURUS -->
         <div class="org-header">
             <span class="section-tag">Struktur Organisasi</span>
             <h2>Susunan Pengurus PRAJA 21</h2>
@@ -382,6 +601,7 @@
             <a href="index.html">Beranda</a>
             <a href="profile.html">Profil</a>
             <a href="organisasi.html">Struktur Organisasi</a>
+            <a href="sekretaris.html">Sekretaris</a>
             <a href="berita.html">Berita</a>
             <a href="proker.html">Program Kerja</a>
             <a href="keuangan.html">Laporan Keuangan</a>
@@ -401,7 +621,17 @@
     </div>
 </footer>
 
-<script src="js/navbar.js"></script>
+<script src="js/navbar.js?v=3"></script>
+<script>
+document.querySelectorAll('.flow-div-toggle').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+        var node = btn.closest('.flow-node');
+        if (!node) return;
+        var isOpen = node.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(isOpen));
+    });
+});
+</script>
 <a href="#" id="backToTop" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></a>
 </body>
 
