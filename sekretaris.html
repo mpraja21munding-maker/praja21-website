@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sekretaris &amp; Arsip Surat | PRAJA 21</title>
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/section.css">
+<link rel="stylesheet" href="css/invoice.css">
+<link rel="stylesheet" href="css/sekretaris.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="container">
+        <a href="index.html" class="logo">
+            <img src="assets/logo/logo-praja21.png" alt="Logo PRAJA 21">
+            <span>PRAJA 21</span>
+        </a>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="profile.html">Profil &amp; Sejarah</a></li>
+                <li><a href="organisasi.html">Struktur</a></li>
+                <li><a href="sekretaris.html" class="active">Sekretaris</a></li>
+                <li><a href="berita.html">Berita</a></li>
+                <li><a href="proker.html">Program Kerja</a></li>
+                <li><a href="keuangan.html">Keuangan</a></li>
+                <li><a href="contact.html">Kontak</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+</header>
+
+<section class="page-header">
+    <div class="container">
+        <h1>Sekretaris &amp; Administrasi</h1>
+        <p>Permohonan surat resmi berformat Times New Roman, histori penomoran (001–012+), dan arsip dokumen organisasi PRAJA 21</p>
+    </div>
+</section>
+
+<section class="sekretaris-section">
+    <div class="container">
+        <!-- Tab Navigasi Internal -->
+        <div class="sek-tabs" role="tablist">
+            <button type="button" class="sek-tab active" data-tab="permohonan">
+                <i class="fa-solid fa-file-pen"></i> Permohonan Surat
+            </button>
+            <button type="button" class="sek-tab" data-tab="histori">
+                <i class="fa-solid fa-clock-rotate-left"></i> Histori Penomoran
+            </button>
+            <button type="button" class="sek-tab" data-tab="dokumen">
+                <i class="fa-solid fa-folder-open"></i> Dokumen Resmi (AD/ART)
+            </button>
+        </div>
+
+        <!-- TAB 1: PERMOHONAN SURAT -->
+        <div id="tab-permohonan" class="sek-panel active">
+            <div class="builder-grid">
+                <div class="form-panel">
+                    <h2>Form Permohonan &amp; Pembuatan Surat</h2>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="skJenis">Jenis / Kode Surat</label>
+                            <select id="skJenis"></select>
+                        </div>
+                        <div class="form-group">
+                            <label for="skDivisi">Lingkup / Divisi (Logo Kop Ke-2)</label>
+                            <select id="skDivisi"></select>
+                        </div>
+                    </div>
+
+                    <div class="form-group" id="skPanitiaWrap" style="display:none;">
+                        <label for="skPanitia">Nama Kepanitiaan (opsional, untuk format panitia)</label>
+                        <input type="text" id="skPanitia" placeholder="Contoh: Tuguran">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="skNomor">Nomor Surat (Otomatis mulai 013)</label>
+                            <input type="text" id="skNomor" readonly>
+                        </div>
+                        <div class="form-group">
+                            <label for="skTanggal">Tanggal Surat</label>
+                            <input type="date" id="skTanggal">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="skLampiran">Lampiran</label>
+                            <input type="text" id="skLampiran" value="-">
+                        </div>
+                        <div class="form-group">
+                            <label for="skSifat">Sifat</label>
+                            <select id="skSifat">
+                                <option value="Biasa">Biasa</option>
+                                <option value="Penting">Penting</option>
+                                <option value="Segera">Segera</option>
+                                <option value="Rahasia">Rahasia</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skPerihal">Perihal Surat</label>
+                        <input type="text" id="skPerihal">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skTujuan">Kepada Yth. / Tujuan Surat</label>
+                        <textarea id="skTujuan" rows="2">Seluruh Anggota PRAJA 21&#10;RT 02 RW 01, Dusun Krajan, Desa Munding</textarea>
+                    </div>
+
+                    <!-- Detail Acara (Muncul otomatis untuk Undangan / Pemberitahuan / Ijin / dll.) -->
+                    <div id="skAcaraBox" class="acara-editor-box">
+                        <div style="font-size:13px;font-weight:700;color:#5b3a29;margin-bottom:10px;">
+                            <i class="fa-solid fa-calendar-day"></i> Detail Pelaksanaan (Otomatis Masuk Isi Surat)
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="skHariTgl">Hari / Tanggal Acara</label>
+                                <input type="text" id="skHariTgl" value="Sabtu, 26 Desember 2026">
+                            </div>
+                            <div class="form-group">
+                                <label for="skWaktu">Waktu</label>
+                                <input type="text" id="skWaktu" value="19.30 WIB – selesai">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="skTempatAcara">Tempat</label>
+                                <input type="text" id="skTempatAcara" value="Balai / Rumah Ketua RT 02 RW 01, Dusun Krajan">
+                            </div>
+                            <div class="form-group">
+                                <label for="skAgenda">Acara / Keperluan</label>
+                                <input type="text" id="skAgenda" value="Rapat Koordinasi &amp; Evaluasi Kegiatan PRAJA 21">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skIsiPembuka">Paragraf Pembuka</label>
+                        <textarea id="skIsiPembuka" rows="3"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="skIsiPenutup">Paragraf Penutup</label>
+                        <textarea id="skIsiPenutup" rows="3"></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="skTtd1Jab">Jabatan Penandatangan 1</label>
+                            <input type="text" id="skTtd1Jab" value="Ketua PRAJA 21">
+                        </div>
+                        <div class="form-group">
+                            <label for="skTtd1Nama">Nama Penandatangan 1</label>
+                            <input type="text" id="skTtd1Nama" value="Muhammad Khanif Khawaza">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="skTtd2Jab">Jabatan Penandatangan 2</label>
+                            <input type="text" id="skTtd2Jab" value="Sekretaris PRAJA 21">
+                        </div>
+                        <div class="form-group">
+                            <label for="skTtd2Nama">Nama Penandatangan 2</label>
+                            <input type="text" id="skTtd2Nama" value="Lala">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label style="display:flex;align-items:center;gap:8px;font-weight:600;cursor:pointer;">
+                            <input type="checkbox" id="skShowTtd2" checked style="width:auto;">
+                            Tampilkan Penandatangan 2
+                        </label>
+                    </div>
+
+                    <button type="button" id="btnCatatHistori" class="btn-save-histori">
+                        <i class="fa-solid fa-bookmark"></i> Catat Nomor ke Histori Surat
+                    </button>
+                    <p id="catatStatus" class="catat-status"></p>
+                </div>
+
+                <!-- PREVIEW SURAT RESMI (TIMES NEW ROMAN) -->
+                <div class="preview-panel">
+                    <div class="preview-header">
+                        <div>
+                            <h2 style="margin-bottom:2px;">Pratinjau Surat Resmi</h2>
+                            <span style="font-size:12.5px;color:#666;">Font khusus: <strong>Times New Roman</strong></span>
+                        </div>
+                        <button type="button" id="btnPrintSuratResmi" class="btn-print">
+                            <i class="fa-solid fa-print"></i> Cetak / Simpan PDF
+                        </button>
+                    </div>
+
+                    <div id="suratResmiSheet" class="tnr-sheet">
+                        <div class="tnr-kop">
+                            <img src="assets/logo/logo-praja21.png" alt="Logo PRAJA 21" class="kop-logo-left">
+                            <div class="tnr-kop-center">
+                                <div class="kop-org">PERKUMPULAN REMAJA RT 02 RW 01 (PRAJA 21)</div>
+                                <div class="kop-div" id="prevKopDivisi" style="display:none;">PRESIDIUM PRAJA 21</div>
+                                <div class="kop-addr">Dusun Krajan, Desa Munding, Kecamatan Bergas, Kabupaten Semarang</div>
+                                <div class="kop-contact">Email: mpraja21.munding@gmail.com | Instagram: @praja.21_</div>
+                            </div>
+                            <img id="prevKopLogoRight" src="assets/logo/logo-presidium.jpg" alt="Logo Divisi" class="kop-logo-right">
+                        </div>
+
+                        <div class="tnr-date" id="prevSkDateLine">Dusun Krajan, Desa Munding, 23 Desember 2026</div>
+
+                        <table class="tnr-meta">
+                            <tr><td>Nomor</td><td>:</td><td id="prevSkNomor">013/U/PRAJA21/XII/2026</td></tr>
+                            <tr><td>Lampiran</td><td>:</td><td id="prevSkLampiran">-</td></tr>
+                            <tr><td>Sifat</td><td>:</td><td id="prevSkSifat">Biasa</td></tr>
+                            <tr><td>Perihal</td><td>:</td><td><strong id="prevSkPerihal">Undangan</strong></td></tr>
+                        </table>
+
+                        <div class="tnr-tujuan">
+                            <div>Kepada Yth.</div>
+                            <div id="prevSkTujuan" style="white-space:pre-line;font-weight:bold;"></div>
+                            <div>di Tempat</div>
+                        </div>
+
+                        <div class="tnr-body">
+                            <p class="salam">Assalamu’alaikum warahmatullahi wabarakatuh,</p>
+                            <p id="prevSkPembuka"></p>
+
+                            <table class="tnr-detail-table" id="prevSkDetailTable">
+                                <tr><td>Hari / Tanggal</td><td>:</td><td id="prevSkHariTgl"></td></tr>
+                                <tr><td>Waktu</td><td>:</td><td id="prevSkWaktu"></td></tr>
+                                <tr><td>Tempat</td><td>:</td><td id="prevSkTempat"></td></tr>
+                                <tr><td>Acara / Keperluan</td><td>:</td><td id="prevSkAgenda"></td></tr>
+                            </table>
+
+                            <p id="prevSkPenutup"></p>
+                            <p class="salam">Wassalamu’alaikum warahmatullahi wabarakatuh.</p>
+                        </div>
+
+                        <div class="tnr-sign-grid" id="prevSkSignGrid">
+                            <div>
+                                <div id="prevSkTtd1Jab">Ketua PRAJA 21</div>
+                                <div class="tnr-sign-space"></div>
+                                <div class="tnr-sign-name" id="prevSkTtd1Nama">Muhammad Khanif Khawaza</div>
+                            </div>
+                            <div id="prevSkTtd2Wrap">
+                                <div id="prevSkTtd2Jab">Sekretaris PRAJA 21</div>
+                                <div class="tnr-sign-space"></div>
+                                <div class="tnr-sign-name" id="prevSkTtd2Nama">Lala</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 2: HISTORI PENOMORAN SURAT -->
+        <div id="tab-histori" class="sek-panel">
+            <div class="histori-header">
+                <div>
+                    <h2>Histori Penomoran Surat 2026</h2>
+                    <p style="font-size:14px;color:#666;margin-top:4px;">
+                        Catatan resmi nomor 001–012 (Mei–Desember 2026) serta surat baru (013 dst.) yang disimpan dari Permohonan Surat, Invoice, dan Tagihan.
+                    </p>
+                </div>
+                <div class="histori-stats">
+                    <span class="stat-pill">Total Tercatat: <strong id="statTotalSurat">12</strong></span>
+                    <span class="stat-pill gold">Nomor Berikutnya: <strong id="statNextNomor">013</strong></span>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="finance-table">
+                    <thead>
+                        <tr>
+                            <th>Urut</th>
+                            <th>Nomor Surat</th>
+                            <th>Bulan / Tanggal</th>
+                            <th>Kode</th>
+                            <th>Divisi</th>
+                            <th>Perihal</th>
+                            <th>Tujuan</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historiSuratBody"></tbody>
+                </table>
+            </div>
+            <p style="font-size:12.5px;color:#666;margin-top:12px;">
+                * Nomor 001–012 adalah arsip bawaan tahun 2026 (Mei 1×, Juni 1×, Juli 1×, Agustus 1× rapat 8 Agt &amp; 1× pengumuman tuguran 16 Agt, September 2×, Oktober 2×, November 2×, Desember 1×). Nomor tambahan yang kamu catat tersimpan otomatis di browser/perangkat ini.
+            </p>
+        </div>
+
+        <!-- TAB 3: DOKUMEN RESMI (PINDAHAN DARI DOKUMEN.HTML) -->
+        <div id="tab-dokumen" class="sek-panel">
+            <div style="margin-bottom:24px;">
+                <span class="section-tag">Arsip &amp; Transparansi</span>
+                <h2>Dokumen Organisasi PRAJA 21</h2>
+                <p class="section-description">
+                    Seluruh aturan dasar, tata tertib, formulir keanggotaan, dan panduan penomoran surat PRAJA 21 tersedia di bawah ini.
+                </p>
+            </div>
+
+            <div class="doc-grid">
+                <div class="doc-card">
+                    <div>
+                        <i class="fa-solid fa-scale-balanced doc-icon"></i>
+                        <h3>AD / ART PRAJA 21</h3>
+                        <p>Anggaran Dasar, Anggaran Rumah Tangga, struktur kepengurusan, landasan hukum, serta Surat Keputusan pengesahan.</p>
+                    </div>
+                    <div class="doc-actions">
+                        <a href="assets/dokumen/AD_ART_PRAJA_21.pdf" target="_blank" class="btn-view">Lihat PDF</a>
+                        <a href="assets/dokumen/AD_ART_PRAJA_21.pdf" download class="btn-dl">Unduh</a>
+                    </div>
+                </div>
+
+                <div class="doc-card">
+                    <div>
+                        <i class="fa-solid fa-clipboard-list doc-icon"></i>
+                        <h3>Tata Tertib &amp; Aturan Umum</h3>
+                        <p>Pedoman kehadiran, izin resmi (sekolah, kesehatan, keluarga), etika forum, penjagaan nama baik, dan pembinaan kunjungan Humas.</p>
+                    </div>
+                    <div class="doc-actions">
+                        <a href="assets/dokumen/Tata_Tertib_PRAJA_21.pdf" target="_blank" class="btn-view">Lihat PDF</a>
+                        <a href="assets/dokumen/Tata_Tertib_PRAJA_21.pdf" download class="btn-dl">Unduh</a>
+                    </div>
+                </div>
+
+                <div class="doc-card">
+                    <div>
+                        <i class="fa-solid fa-file-signature doc-icon"></i>
+                        <h3>Komitmen Keanggotaan</h3>
+                        <p>Surat pernyataan komitmen anggota PRAJA 21 (wajib bagi kelas VII / 1 SMP ke atas dan sukarela di bawahnya).</p>
+                    </div>
+                    <div class="doc-actions">
+                        <a href="assets/dokumen/Komitmen_Keanggotaan_PRAJA_21.pdf" target="_blank" class="btn-view">Lihat PDF</a>
+                        <a href="assets/dokumen/Komitmen_Keanggotaan_PRAJA_21.pdf" download class="btn-dl">Unduh</a>
+                    </div>
+                </div>
+
+                <div class="doc-card">
+                    <div>
+                        <i class="fa-solid fa-people-roof doc-icon"></i>
+                        <h3>Persetujuan Orang Tua / Wali</h3>
+                        <p>Lembar persetujuan dan dukungan orang tua/wali dalam pembinaan kedisiplinan dan keaktifan anggota PRAJA 21.</p>
+                    </div>
+                    <div class="doc-actions">
+                        <a href="assets/dokumen/Persetujuan_Orang_Tua_PRAJA_21.pdf" target="_blank" class="btn-view">Lihat PDF</a>
+                        <a href="assets/dokumen/Persetujuan_Orang_Tua_PRAJA_21.pdf" download class="btn-dl">Unduh</a>
+                    </div>
+                </div>
+
+                <div class="doc-card">
+                    <div>
+                        <i class="fa-solid fa-hashtag doc-icon"></i>
+                        <h3>Sistematika Penomoran Surat</h3>
+                        <p>Panduan resmi format penomoran surat PRAJA 21, surat divisi, surat kepanitiaan, daftar kode surat (termasuk kode Nov untuk Nota/Invoice), dan kode divisi.</p>
+                    </div>
+                    <div class="doc-actions">
+                        <a href="assets/dokumen/Sistematika_Penomoran_PRAJA_21.pdf" target="_blank" class="btn-view">Lihat PDF</a>
+                        <a href="assets/dokumen/Sistematika_Penomoran_PRAJA_21.pdf" download class="btn-dl">Unduh</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer id="footer">
+    <div class="container footer-container">
+        <div class="footer-about">
+            <img src="assets/logo/logo-praja21.png" alt="Logo PRAJA 21" loading="lazy">
+            <h3>PRAJA 21</h3>
+            <p>
+                Perkumpulan Remaja RT 02 RW 01 Dusun Krajan, Desa Munding yang menjadi wadah
+                generasi muda dalam membangun kebersamaan, kepedulian sosial,
+                serta semangat berkarya bagi masyarakat.
+            </p>
+        </div>
+        <div class="footer-menu">
+            <h4>Navigasi</h4>
+            <a href="index.html">Beranda</a>
+            <a href="profile.html">Profil</a>
+            <a href="organisasi.html">Struktur Organisasi</a>
+            <a href="sekretaris.html">Sekretaris &amp; Dokumen</a>
+            <a href="berita.html">Berita</a>
+            <a href="proker.html">Program Kerja</a>
+            <a href="keuangan.html">Laporan Keuangan</a>
+            <a href="invoice.html">Buat Nota / Invoice</a>
+            <a href="surat-tagihan.html">Buat Surat Tagihan</a>
+            <a href="contact.html">Kontak</a>
+        </div>
+        <div class="footer-contact">
+            <h4>Media Sosial</h4>
+            <p><i class="fa-brands fa-instagram"></i> @praja.21_</p>
+            <p><i class="fa-brands fa-tiktok"></i> @Praja21</p>
+            <p><i class="fa-solid fa-envelope"></i> mpraja21.munding@gmail.com</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        © 2026 PRAJA 21 | Perkumpulan Remaja RT 02 RW 01
+    </div>
+</footer>
+
+<a href="#" id="backToTop" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></a>
+<script src="js/navbar.js"></script>
+<script src="js/penomoran.js"></script>
+<script src="js/sekretaris.js"></script>
+</body>
+</html>
