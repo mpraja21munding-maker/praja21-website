@@ -1807,7 +1807,71 @@ const transaksiKeuangan = [
     "kategori": "Jimpitan Harian",
     "tipe": "masuk",
     "nominal": 26500
-  }
+  },
+  {
+    "tanggal": "2026-12-23",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (23 Desember 2026)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 26500
+  },
+  {
+    "tanggal": "2026-12-24",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (24 Desember 2026)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 14000
+  },
+  {
+    "tanggal": "2026-12-25",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (25 Desember 2026)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 19000
+  },
+  {
+    "tanggal": "2026-12-26",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (26 Desember 2026)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 25000
+  },
+  {
+    "tanggal": "2026-12-27",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (27 Desember 2026)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 16500
+  },
+  {
+    "tanggal": "2026-12-28",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (28 Desember 2026)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 18000
+  },
+  {
+    "tanggal": "2026-12-29",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (29 Desember 2026)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 15000
+  },
+  {
+    "tanggal": "2026-12-30",
+    "bulan": "2026-12",
+    "keterangan": "Jimpitan Harian (30 Desember 2026)",
+    "kategori": "Jimpitan Harian",
+    "tipe": "masuk",
+    "nominal": 17500
+  },
 ];
 
 
